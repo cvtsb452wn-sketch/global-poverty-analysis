@@ -64,6 +64,19 @@ footer { color: var(--ink-2); font-size: 12.5px; margin-top: 24px; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 @media (max-width: 560px) { section { padding: 18px 16px; } }
+
+@page { size: A4; margin: 12mm; }
+@media print {
+  body {
+    background: #fff;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  main { max-width: none; padding: 0; }
+  .kpis, section img, table { break-inside: avoid; }
+  section h2, section p.caption { break-after: avoid; }
+  a { color: var(--ink); }
+}
 """
 
 

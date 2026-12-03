@@ -8,6 +8,9 @@
 
 ![报告预览](docs/report-preview.png)
 
+📄 **在线报告**：<https://cvtsb452wn-sketch.github.io/global-poverty-analysis/> ·
+[PDF 下载](docs/report.pdf)（4 页，含完整图表与表格）
+
 ## 关键发现
 
 - **长期趋势**：1993–2021 年，人口加权贫困率从 **44.1% 降至 8.6%**，累计下降
@@ -36,6 +39,10 @@ data-analysis-demo/
 │  ├─ share-of-population-...csv
 │  ├─ population.csv            # 已缓存，运行 demo 无需联网
 │  └─ README.md                 # 数据来源与字段说明
+├─ docs/
+│  ├─ index.html                # 在线报告（GitHub Pages）
+│  ├─ report.pdf                # PDF 版报告
+│  └─ report-preview.png
 └─ output/                      # 运行后生成
    ├─ charts/                   # 3 张 PNG
    ├─ tables/                   # 3 份 CSV（utf-8-sig，Excel 可直接打开）
